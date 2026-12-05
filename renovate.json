@@ -19,6 +19,12 @@
       "matchFileNames": ["tests/Apitally.Tests/Apitally.Tests.csproj"],
       "matchPackageNames": ["OpenTelemetry.*"],
       "enabled": false
+    },
+    {
+      "description": "Keep each TestHost reference on the major version of its target framework",
+      "matchPackageNames": ["Microsoft.AspNetCore.TestHost"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
     }
   ],
   "vulnerabilityAlerts": {
